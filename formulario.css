@@ -1,0 +1,23 @@
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff; 
+}
+
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; 
+}
+
+
+nav a {
+    color: #3498db;          
+    text-decoration: none;  
+    font-weight: bold;
+    transition: color 0.3s ease; 
+}
+
+
+nav a:hover {
+    color: #1abc9c;         
+    text-decoration: none;   
+}
